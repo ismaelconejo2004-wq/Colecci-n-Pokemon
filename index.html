@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Colección Pokémon TCG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand">
+      <span class="ball" aria-hidden="true"></span>
+      <span>Mi Colección Pokémon</span>
+    </a>
+    <div class="top-stats" id="topStats"></div>
+    <div class="top-actions">
+      <select id="langSelect" title="Idioma de las cartas">
+        <option value="es">Español</option>
+        <option value="en">English</option>
+      </select>
+      <button id="exportBtn" class="btn ghost" title="Descargar copia de seguridad">⬇ Exportar</button>
+      <label class="btn ghost" title="Restaurar copia de seguridad">
+        ⬆ Importar<input type="file" id="importInput" accept="application/json" hidden>
+      </label>
+    </div>
+  </header>
+
+  <main id="app">
+    <p class="loading">Cargando…</p>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+      <img id="modalImg" alt="">
+      <p id="modalCaption"></p>
+    </div>
+  </div>
+
+  <footer class="foot">
+    Datos e imágenes: <a href="https://tcgdex.dev" target="_blank" rel="noopener">TCGdex</a>.
+    Tu colección se guarda en este navegador — usa «Exportar» para hacer copias de seguridad.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
